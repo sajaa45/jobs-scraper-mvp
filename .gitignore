@@ -1,0 +1,29 @@
+# Environment variables
+.env
+
+# Google credentials
+credentials.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environment
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+
+# Scraped data
+*.csv
+*.html
+
+# OS
+.DS_Store
+Thumbs.db
